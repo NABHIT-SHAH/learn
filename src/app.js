@@ -13,3 +13,8 @@ app.get("/newapi",(req,res,err)=>{
     console.log("/newapi");
     res.send("you reached the new api path");
 });
+
+app.get("/newfeature",(req,res,err)=>{
+    console.log("/newfeature");
+    res.send("you reached the new feature path");
+} );
