@@ -8,3 +8,8 @@ app.get("/",(req,res,err)=>{
     console.log("/path");
     res.send("you reached the root path");
 });
+
+app.get("/newapi",(req,res,err)=>{
+    console.log("/newapi");
+    res.send("you reached the new api path");
+});
